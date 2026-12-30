@@ -1,8 +1,9 @@
+import GuideContentContainer from "../../../components/GuideContentContainer"
 
 export default function HTTPStatusGuide() {
     return (
         <div>
-            <h1>HTTP Status Code</h1>
+            <h1 className="text-4xl font-bold mb-5">HTTP Status Code</h1>
             <AuthenticationAndAuthorization />
         </div>
     )
@@ -10,8 +11,8 @@ export default function HTTPStatusGuide() {
 
 function AuthenticationAndAuthorization() {
     return (
-        <div>
-            <h1>🔐 Authentication And Authorization</h1>
+        <GuideContentContainer className={"[&>div,&>h2]:mx-auto [&>h2]:px-5 [&>div]:px-10 [&>div]:max-w-300 [&>h2]:max-w-350"}>
+            <h2>🔐 Authentication And Authorization</h2>
 
             <div>
                 <h2>🔴 401 Unauthorized</h2>
@@ -19,7 +20,7 @@ function AuthenticationAndAuthorization() {
                     <p><strong>Meaning:</strong></p>
                     <ul><li>"I don't know who you are."</li></ul>
 
-                    <li>Use <strong>ONLY</strong> when:</li>
+                    <p>Use <strong>ONLY</strong> when:</p>
                     <ul>
                         <li>No token</li>
                         <li>Invalid token</li>
@@ -70,7 +71,7 @@ raise HTTPException(
             </div>
             <hr />
 
-            <h1>📦 Resource Existence</h1>
+            <h2>📦 Resource Existence</h2>
             <div>
                 <h2>🔴 404 Not Found</h2>
                 <p><strong>Meaning:</strong></p>
@@ -96,9 +97,8 @@ if not student:
             </div>
             <hr />
 
+            <h2>⛓️‍💥 Client Mistake</h2>
             <div>
-                <h1>⛓️‍💥 Client Mistake</h1>
-
                 <div>
                     <h2>🔴 400 Bad Request</h2>
                     <p><strong>Meaning:</strong></p>
@@ -139,8 +139,8 @@ if not student:
             </div>
             <hr />
 
+            <h2>✏️ Success Responses</h2>
             <div>
-                <h1>✏️ Success Responses</h1>
                 <div>
                     <h2>🟢 200 OK</h2>
                     <ul>
@@ -179,8 +179,8 @@ if not student:
             </div>
             <hr />
 
+            <h2>💥 Server Errors (dev's fault)</h2>
             <div>
-                <h1>💥 Server Errors (dev's fault)</h1>
                 <div>
                     <h2>🔴 500 Internal Server Error</h2>
                     <p><strong>Meaning:</strong></p>
@@ -192,13 +192,13 @@ if not student:
             </div>
             <hr />
 
+            <h2>🔑 One rule to memorize</h2>
             <div>
-                <h1>🔑 One rule to memorize</h1>
                 <ul>
                     <li><strong>401</strong> = authentication failed</li>
                     <li><strong>403</strong> = authorization failed</li>
                 </ul>
             </div>
-        </div>
+        </GuideContentContainer>
     )
 }
