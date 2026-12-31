@@ -1,5 +1,5 @@
 import {Link, useParams} from 'react-router-dom'
-import { languageRoute } from '../routeData'
+import { languageRoute } from '../routes/data/routeData'
 
 const navigationLinks = [
     {url: "javascript", text: "Javascript"},

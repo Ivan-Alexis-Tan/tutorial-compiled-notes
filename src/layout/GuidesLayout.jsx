@@ -1,7 +1,7 @@
 import { useParams, Outlet, Link, Navigate} from 'react-router-dom'
 import { useEffect, useState } from 'react';
 
-import { languageRoute } from '../routeData';
+import { languageRoute } from '../routes/data/routeData';
 
 import LanguagePage from '../pages/Language';
 import LibraryPage from '../pages/LibrarayPage';

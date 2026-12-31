@@ -1,5 +1,5 @@
 import { useParams } from "react-router-dom"
-import { languageRoute } from "../../../routeData"
+import { languageRoute } from "../../../routes/data/routeData"
 
 import VanillaCssCombinators from "./guides/VanillaCssCombinators"
 import VanillaCssPseudoClasses from "./guides/VanillaCssPsuedoClasses"

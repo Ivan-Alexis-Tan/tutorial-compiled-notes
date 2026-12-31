@@ -1,4 +1,4 @@
-import { languageRoute } from "../../../routeData"
+import { languageRoute } from "../../../routes/data/routeData"
 import { useParams } from "react-router-dom"
 
 const titles = languageRoute('javascript').libTitles('nextjs')

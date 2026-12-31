@@ -1,7 +1,7 @@
 import { Link, Outlet } from "react-router-dom";
 import { useEffect, useState } from "react";
 
-import { languageRoute, languages } from "../routeData";
+import { languageRoute, languages } from "../routes/data/routeData";
 import { capsEveryWord } from "../lib/helpers";
 
 import CodingChallengeLanguages from "../coding-challenges/ChallengeLanguages";

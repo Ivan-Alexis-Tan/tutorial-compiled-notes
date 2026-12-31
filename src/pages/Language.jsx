@@ -1,6 +1,6 @@
 import { useParams, Link, Navigate } from 'react-router-dom'
 
-import { languageRoute } from "../routeData"
+import { languageRoute } from "../routes/data/routeData"
 
 export default function LanguagePage() {
     const { language, library } = useParams();

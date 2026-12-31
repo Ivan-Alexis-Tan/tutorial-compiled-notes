@@ -1,6 +1,6 @@
 import { useParams } from 'react-router-dom'
 
-import { languageRoute } from '../../routeData';
+import { languageRoute } from '../../routes/data/routeData';
 
 import C19ReactQuery from './react-guides/ReactQuery';
 import C20ZustandGuide from './react-guides/ReactZustand';

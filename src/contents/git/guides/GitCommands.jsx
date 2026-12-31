@@ -1,4 +1,4 @@
-import { languageRoute } from "../../../routeData"
+import { languageRoute } from "../../../routes/data/routeData"
 
 const titles = languageRoute("git").libTitles("base")
 

@@ -1,7 +1,7 @@
 import { Link, Navigate, Outlet, useLocation, useParams } from "react-router-dom"
 import { useState } from "react";
 
-import { languageRoute } from "../routeData";
+import { languageRoute } from "../routes/data/routeData";
 
 export default function LibraryPage() {
     const {language, library, id } = useParams();
